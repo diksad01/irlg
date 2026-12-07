@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --irl-navy: #0B1E3B;
+  --irl-navy-mid: #132B52;
+  --irl-gold: #C59B43;
+  --irl-gold-light: #DFC07A;
+  --irl-teal: #0D6E6E;
+  --irl-crimson: #8F1D36;
+  --irl-ivory: #F8F6F0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--irl-ivory);
+  color: var(--irl-navy);
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, Cambria, serif;
+}
+
+.font-sans-body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.bg-kano-pattern {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(197, 155, 67, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(13, 110, 110, 0.09) 0%, transparent 45%),
+    linear-gradient(to right, rgba(197, 155, 67, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 155, 67, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0B1E3B !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-appendix-backdrop {
+    position: static !important;
+    inset: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .print-appendix-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}

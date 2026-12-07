@@ -1,0 +1,15 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+
+# Environment & Local Secrets
+.env
+.env.*
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
+
+# Privacy Guard: Never commit PDF documents
+*.pdf
